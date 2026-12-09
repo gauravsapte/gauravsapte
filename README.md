@@ -11,4 +11,4 @@ I'm a final-year **IT student** building skills in software development and data
 - *Projects coming soon — currently building and documenting my upcoming work here!*
 
 ### 📫 Connect With Me
-- **LinkedIn:** [ ](https://www.linkedin.com/in/gaurav-sapte-a521383b7?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **LinkedIn:** [ https://www.linkedin.com/in/gaurav-sapte-a521383b7?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/gaurav-sapte-a521383b7?utm_source=share_via&utm_content=profile&utm_medium=member_android)
